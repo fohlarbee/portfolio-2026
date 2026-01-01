@@ -1,0 +1,132 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Paybancx App",
+      "description": "Welcome to Paybancx, the ultimate mobile app designed to simplify and secure your everyday financial life. Whether you need to manage your wallet balance, track transactions, pay bills, or send money to friends and family, Paybancx puts powerful banking tools right in your pocket.",
+      "category": "Fintech",
+      "website": "https://paybancx.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.ezac101.paybancx",
+      "appstore": null,
+      "imageFolder": "Paybancx",
+      "images": [
+        "PAYBANCX 1_091215_corrected.jpg",
+        "PAYBANCX 2_091228_corrected.jpg",
+        "PAYBANCX 3_032029.jpg",
+        "PAYBANCX 4_091304_corrected.jpg",
+        "PAYBANCX 5_091159_corrected.jpg"
+      ],
+      "features": [
+        "Smart Wallet Management",
+        "Seamless Transactions",
+        "Bill Payments",
+        "AURA-X AI Wallet Assistant",
+        "Secure & Trusted"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Nawo App",
+      "description": "Nawó brings Nigeria's iconic money-spraying culture into the digital age - letting you celebrate, flex, and spray money at parties without stress. No more mint wahala, no EFCC/CBN drama — just seamless fun.",
+      "category": "Fintech",
+      "website": "https://www.nawoapp.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.fohlarbee.nowo",
+      "appstore": "https://apps.apple.com/ng/app/nawoapp-spray-money/id6755552318",
+      "imageFolder": "Nawo",
+      "images": [
+        "NAWO APP STORE 1.jpg",
+        "NAWO APP STORE 2.jpg",
+        "NAWO APP STORE 3.jpg",
+        "NAWO APP STORE 4.jpg",
+        "NAWO APP STORE 5.jpg",
+        "NAWO APP STORE 6.jpg"
+      ],
+      "features": [
+        "Spray Money Instantly",
+        "Join Any Party via QR Codes",
+        "Deposit & Withdraw Easily",
+        "Track Spending & Balance",
+        "Compete on Leaderboards"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Nawo for Business",
+      "description": "Nawo is a groundbreaking app that transforms the traditional Nigerian practice of spraying money at parties into a secure, fun, and digital experience. Celebrate with ease, connect with friends, and enjoy seamless transactions, all within one app.",
+      "category": "Fintech",
+      "website": "https://www.nawoapp.com/",
+      "playstore": null,
+      "appstore": null,
+      "imageFolder": "Nawo",
+      "images": [
+        "NAWO APP STORE 1.jpg",
+        "NAWO APP STORE 2.jpg",
+        "NAWO APP STORE 3.jpg"
+      ],
+      "features": [
+        "Business Account Management",
+        "Event Management",
+        "Seamless Transactions",
+        "Secure Platform"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Chakam",
+      "description": "Upload your funniest screenshots or meme images and lock them in your digital time capsule. Get an email next year and relive those throwback moments!",
+      "category": "Social",
+      "website": "https://www.chakam.com.ng/",
+      "playstore": null,
+      "appstore": null,
+      "imageFolder": "Chakam",
+      "images": [
+        "Chakam Capsule — Mozilla Firefox 01_01_2026 22_29_43.png"
+      ],
+      "features": [
+        "Upload Screenshots & Memes",
+        "Digital Time Capsule",
+        "Email Reminders",
+        "Relive Throwback Moments"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Co-Git",
+      "description": "Co-Git is an AI-powered platform that helps developers manage complex projects with less stress. It intelligently summarizes repositories, assists with commits, and provides powerful AI-driven search to navigate large codebases easily.",
+      "category": "Developer Tools",
+      "website": "https://co-git.vercel.app",
+      "playstore": null,
+      "appstore": null,
+      "imageFolder": "Co-git",
+      "images": [
+        "fohlarbee_co-git_ Manage massive codebases with AI. Summarize, search, and commit smarter with Co-Git. — Mozilla Firefox 01_01_2026 22_33_27.png"
+      ],
+      "features": [
+        "AI Repo Summarization",
+        "Commit Assistance",
+        "AI Search",
+        "Audio Meeting Breakdown"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "ChatPDF",
+      "description": "Join millions of students, research experts, and professionals to instantly answer questions and understand research with AI-powered RAG system.",
+      "category": "AI/Research",
+      "website": "https://chatpdf-navy-one.vercel.app/",
+      "playstore": null,
+      "appstore": null,
+      "imageFolder": "ChatPDF",
+      "images": [
+        "HeroSection_image.jpg"
+      ],
+      "features": [
+        "AI-Powered PDF Analysis",
+        "RAG System",
+        "Instant Q&A",
+        "Research Understanding"
+      ]
+    }
+  ]
+}
+
