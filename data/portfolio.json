@@ -1,0 +1,79 @@
+{
+  "personal_info": {
+    "full_name": "Olanrewaju Samuel Folaranmi",
+    "title": "Backend-Focused Full-Stack Engineer",
+    "email": "sammyola246@gmail.com",
+    "phone": "+234-81-6117-4630",
+    "location": "Nigeria",
+    "portfolio": "https://my-portfolio-beta-three-33.vercel.app/",
+    "github": "https://github.com/fohlarbee",
+    "linkedin": "https://www.linkedin.com/in/samuel-olanrewaju-abimbola-037212255",
+    "twitter": "https://x.com/fohlarbeefb"
+  },
+  "summary": "Backend-focused Full-Stack Engineer with 4.5+ years of industry experience building and scaling production web and mobile applications. Strong in JavaScript, TypeScript, Golang, Node.js, and NestJS, with a proven track record of delivering fintech and SaaS products, including AI-powered features, from concept to deployment using clean architecture and cloud-ready systems.",
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "Golang", "Python"],
+    "backend": ["Node.js", "NestJS", "REST APIs", "System Design"],
+    "frontend": ["React", "React Native", "Next.js"],
+    "databases": ["PostgreSQL", "MySQL", "SQLite", "MongoDB"],
+    "devops_cloud": ["Docker", "AWS", "CI/CD"],
+    "other": ["Networking"]
+  },
+  "work_experience": [
+    {
+      "company": "Nawo LTD",
+      "role": "Golang Developer",
+      "start_date": "Jan 2024",
+      "end_date": "Present",
+      "responsibilities": [
+        "Built a scalable Golang backend using clean architecture and modular design principles",
+        "Implemented RESTful APIs for authentication, posts, and feeds",
+        "Set up Dockerized environments, CI/CD pipelines, logging, and configuration management",
+        "Improved backend reliability and production scalability"
+      ]
+    },
+    {
+      "company": "Paybancx LTD",
+      "role": "Full-Stack Engineer",
+      "start_date": "Aug 2021",
+      "end_date": "Nov 2025",
+      "responsibilities": [
+        "Shipped production fintech features supporting real-world transactions",
+        "Built scalable backend APIs for payments and onboarding flows",
+        "Collaborated with product and design teams to deliver secure user experiences",
+        "Led end-to-end Android production releases on Google Play Store"
+      ]
+    },
+    {
+      "company": "Nawo LTD",
+      "role": "Frontend Engineer",
+      "start_date": "Mar 2022",
+      "end_date": "Present",
+      "responsibilities": [
+        "Developed and shipped polished user-facing mobile features",
+        "Collaborated with backend and product teams for smooth feature rollouts",
+        "Led production releases to Apple App Store and Google Play Store"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Jos, Plateau State",
+      "degree": "Bachelor of Science in Computer Science",
+      "start_date": "Nov 2019",
+      "end_date": "Aug 2025",
+      "details": "Relevant coursework in Software Architecture and Project Management"
+    },
+    {
+      "institution": "Blockfuse Labs, Jos",
+      "program": "Blockchain Development Program",
+      "status": "Dec 2025 - Present",
+      "details": "Specialization in decentralized applications and smart contracts. Capstone project on innovations in blockchain solutions for real-world applications."
+    }
+  ],
+  "certifications": [
+    "Project Management Professional (PMP)",
+    "Certified Database Engineer with SQL - CS50, Cambridge"
+  ]
+}
+
