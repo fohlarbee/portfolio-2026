@@ -6,12 +6,13 @@ import { useRef } from 'react';
 
 interface SkillsProps {
   skills: {
+    ai_ml?: string[];
     languages: string[];
     backend: string[];
     frontend: string[];
     databases: string[];
     devops_cloud: string[];
-    other: string[];
+    other?: string[];
   };
 }
 
@@ -34,12 +35,13 @@ export default function Skills({ skills }: SkillsProps) {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   const skillCategories = [
+    ...(skills.ai_ml?.length ? [{ title: 'AI / ML', items: skills.ai_ml }] : []),
     { title: 'Languages', items: skills.languages },
     { title: 'Backend', items: skills.backend },
     { title: 'Frontend', items: skills.frontend },
     { title: 'Databases', items: skills.databases },
     { title: 'DevOps & Cloud', items: skills.devops_cloud },
-    { title: 'Other', items: skills.other },
+    ...(skills.other?.length ? [{ title: 'Other', items: skills.other }] : []),
   ];
 
   return (

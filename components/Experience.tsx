@@ -9,6 +9,7 @@ interface Experience {
   role: string;
   start_date: string;
   end_date: string;
+  tagline?: string;
   responsibilities: string[];
 }
 
@@ -55,6 +56,11 @@ export default function Experience({ experiences }: ExperienceProps) {
                 <p className="text-sm sm:text-base text-neutral-500 mb-4">
                   {exp.start_date} — {exp.end_date}
                 </p>
+                {exp.tagline && (
+                  <p className="text-sm sm:text-base text-neutral-600 italic mb-4 border-l-2 border-white/40 pl-4">
+                    {exp.tagline}
+                  </p>
+                )}
               </div>
               <ul className="space-y-2 sm:space-y-3">
                 {exp.responsibilities.map((responsibility, idx) => (

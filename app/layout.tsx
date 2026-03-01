@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Olanrewaju Samuel Folaranmi | Backend-Focused Full-Stack Engineer',
-  description: 'Backend-focused Full-Stack Engineer with 4.5+ years of experience building and scaling production fintech and SaaS applications. Expert in JavaScript, TypeScript, Golang, Node.js, and NestJS.',
-  keywords: ['Backend Engineer', 'Full-Stack Engineer', 'Fintech Engineer', 'Node.js', 'Golang', 'TypeScript', 'NestJS', 'React', 'Next.js', 'Software Engineer', 'Nigeria'],
+  title: 'Olanrewaju Samuel Folaranmi | AI Engineer & Full-Stack Developer',
+  description: 'Building LLM-powered products, autonomous AI agents, and RAG systems. Full-Stack Engineer specialising in Python, Golang, LangChain, and LangGraph.',
+  keywords: ['AI Engineer', 'Full-Stack Developer', 'LangChain', 'LangGraph', 'RAG', 'Python', 'Golang', 'Node.js', 'TypeScript', 'React', 'Next.js', 'Software Engineer', 'Nigeria'],
   authors: [{ name: 'Olanrewaju Samuel Folaranmi' }],
   openGraph: {
-    title: 'Olanrewaju Samuel Folaranmi | Backend-Focused Full-Stack Engineer',
-    description: 'Backend-focused Full-Stack Engineer with 4.5+ years of experience building and scaling production fintech and SaaS applications.',
+    title: 'Olanrewaju Samuel Folaranmi | AI Engineer & Full-Stack Developer',
+    description: 'Building LLM-powered products, autonomous AI agents, and RAG systems. Full-Stack Engineer specialising in Python, Golang, LangChain, and LangGraph.',
     type: 'website',
   },
   robots: {

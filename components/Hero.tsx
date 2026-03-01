@@ -7,6 +7,7 @@ import { MdDownload } from "react-icons/md";
 interface PersonalInfo {
   full_name: string;
   title: string;
+  subtitle?: string;
   email: string;
   phone: string;
   location: string;
@@ -54,7 +55,7 @@ export default function Hero({ data }: HeroProps) {
             />
           </div>
           <motion.a
-            href="/Olanrewaju-Samuel-Folaranmi-resume.pdf"
+            href="/Olanrewaju-Samuel-Folaranmi-Resume.pdf"
             download
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -80,9 +81,8 @@ export default function Hero({ data }: HeroProps) {
             {personal_info.title}
           </p>
           <p className="text-base sm:text-lg text-neutral-700 leading-relaxed max-w-2xl">
-            Building scalable backend systems and full-stack applications for
-            fintech and SaaS. Focused on clean architecture, production
-            reliability, and delivering value through code.
+            {personal_info.subtitle ??
+              "Building scalable backend systems and full-stack applications for fintech and SaaS. Focused on clean architecture, production reliability, and delivering value through code."}
           </p>
         </motion.div>
       </div>

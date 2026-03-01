@@ -6,7 +6,7 @@ A modern, professional full-stack developer portfolio website built with Next.js
 
 - Clean, minimal design inspired by Notion/Linear/Vercel
 - Fully responsive (desktop-first, mobile-optimized)
-- SEO optimized for backend/full-stack/fintech engineer keywords
+- SEO optimized for AI engineer and full-stack developer keywords
 - Professional presentation with hero section, skills, experience, education, and contact
 
 ## Getting Started
