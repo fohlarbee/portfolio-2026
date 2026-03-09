@@ -55,7 +55,7 @@ export default function Hero({ data }: HeroProps) {
             />
           </div>
           <motion.a
-            href="/Olanrewaju-Samuel-Folaranmi-Resume.pdf"
+            href="/Olanrewaju-Samuel-Folaranmi-resume.pdf"
             download
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
